@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 FixIt App
 
 
@@ -52,3 +53,6 @@ com.fixit.api/
 │   └── util/
 │
 └── FixitApiApplication.java
+=======
+
+>>>>>>> a5ff64ceb96172a6567a1a02e7487430cd401c0f
