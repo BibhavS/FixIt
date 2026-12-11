@@ -1,0 +1,48 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies & virtual environments
+node_modules/
+vendor/
+venv/
+.venv/
+env/
+
+# Build & compiled outputs
+dist/
+build/
+out/
+target/
+bin/
+*.class
+*.jar
+*.war
+*.exe
+*.o
+*.so
+*.dylib
+
+# Caches, logs & test coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage/
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
