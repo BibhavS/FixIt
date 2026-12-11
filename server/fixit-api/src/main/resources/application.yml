@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: fixit-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fixit_db
+    username: fixit_user
+    password: ${DB_PASSWORD:local_password}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

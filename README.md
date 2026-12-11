@@ -1,1 +1,54 @@
-s
+FixIt App
+
+
+
+com.fixit.api/
+│
+├── config/
+│   ├── SecurityConfig.java
+│   ├── RedisConfig.java
+│   └── CorsConfig.java
+│
+├── auth/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── dto/
+│   └── entity/
+│
+├── user/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── dto/
+│   └── entity/
+│
+├── maintenance/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── dto/
+│   ├── entity/
+│   └── mapper/
+│
+├── assignment/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   └── dto/
+│
+├── notification/
+│   ├── controller/
+│   ├── service/
+│   └── event/
+│
+├── storage/
+│   ├── service/
+│   └── config/
+│
+├── common/
+│   ├── exception/
+│   ├── response/
+│   └── util/
+│
+└── FixitApiApplication.java
